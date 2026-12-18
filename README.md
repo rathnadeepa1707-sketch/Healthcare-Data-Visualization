@@ -1,4 +1,4 @@
-# <p align="center" Healthcare Data Visualization</p> 
+# <p align="center">Healthcare Data Visualization</p> 
 
 This repository turns the cleaned healthcare dataset from Task 1 into four labeled Matplotlib charts, each paired with a one-sentence insight, followed by the three most important patterns.
 
